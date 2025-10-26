@@ -1,0 +1,21 @@
+ :root {
+        --main-color: #808080;
+        --black: #13131a;
+        --bg: #000000;
+        --border: 0.1rem solid rgba(255,255,255,0.3);
+        font-size: 10px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 { font-size: 3rem; }
+    a { color: #fff; text-decoration: underline; margin-top: 20px; }
